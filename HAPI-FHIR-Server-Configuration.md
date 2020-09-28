@@ -8,7 +8,7 @@ http://build.fhir.org/ig/HL7/genomics-reporting/package.tgz
 hapi-fhir-cli upload-definitions -t http://localhost:8080/hapi-fhir-jpaserver/fhir/ -v r4
 
 ## Enable Terminology uploader on HAPI-FHIR JPA Server
-Class ca.uhn.fhir.jpa.starter.JpaRestfulServer
+In the class ca.uhn.fhir.jpa.starter.JpaRestfulServer, update code as below:
 
 if (true) { 
    registerProvider(appCtx.getBean(TerminologyUploaderProvider.class));
@@ -35,4 +35,3 @@ More info about Capability Statement <a href='https://hl7.org/fhir/R4/conformanc
 
 ## Add Capability Statement to FHIR server. (Should be part of conformance?)
 More info about Capability Statement <a href='https://hl7.org/fhir/R4/capabilitystatement-definitions.html'>here</a> 
-
