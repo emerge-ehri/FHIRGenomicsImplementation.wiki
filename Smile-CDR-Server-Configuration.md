@@ -22,8 +22,3 @@ The zip file and property file directories need to be full path.
 
 ## Upload Profile to Smile CDR
 In the Fhirweb UI, go to StructureDefinition -> CRUD operations -> copy each StructureDefinition-*.json text to the Create textbox -> click Create button
-
-## Security Config
-Admin_web UI -> Module Configuration: fhir_endpoint 8000 -> Auth: General for APIs -> set Allow Anonymous Access as No
-
-Admin_web UI -> Module Configuration: fhir_endpoint 8000 -> Auth: HTTP Basic -> set HTTP Basic Security as Yes
